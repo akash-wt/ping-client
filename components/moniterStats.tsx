@@ -11,6 +11,7 @@ import {
   Trash2,
   Wifi,
   WifiOff,
+  X,
 } from "lucide-react";
 import { useState } from "react";
 import {
